@@ -1,5 +1,5 @@
 :root {
-  /* Colores */
+  /* Colors */
   --color-bg: #f3f5f4;
   --color-surface: #ffffff;
   --color-text: #16231f;
@@ -14,7 +14,7 @@
   --color-danger: #b91c1c;
   --color-danger-soft: #fde4e4;
 
-  /* Tipografía */
+  /* Font */
   --font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --font-size-sm: 0.875rem;
   --font-size-md: 1rem;
@@ -22,7 +22,7 @@
   --font-size-xl: 1.625rem;
   --font-size-2xl: 2.25rem;
 
-  /* Espaciado */
+  /* Space */
   --space-1: 0.25rem;
   --space-2: 0.5rem;
   --space-3: 0.75rem;
@@ -30,7 +30,7 @@
   --space-5: 1.5rem;
   --space-6: 2rem;
 
-  /* Radios y sombra */
+  /* Radious and shadow */
   --radius-md: 0.75rem;
   --radius-pill: 999px;
   --shadow: 0 6px 24px rgba(15, 40, 35, 0.1);
