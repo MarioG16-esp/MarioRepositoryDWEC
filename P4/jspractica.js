@@ -1,55 +1,53 @@
-/**
- * This code is just to read the json file. Don't worry about it. We will see it in detail in next sectioins
- * Write your own code in the procesarJSON function
- */
-
-/**
- * Este código es solo para leeer el archivo json. No os preocupéis por él, lo veremos y lo analizaremos en próximos capítulos
- * Escribir vuestro código en la función procesarJSON
- */
+// Fetch the heroes data from the local JSON file
 
 fetch("./data/heroes.json")
   .then((response) => {
+  
+  // Parse the response body as JSON
     return response.json();
   })
   .then((jsondata) => {
+    // Log the data for debugging
     console.log(jsondata);
+  // Render a card for each character
     renderCards(jsondata);
   })
   .catch((e) => {
+    // Log any error that happens during the request or parsing
     console.log(e);
   });
 
 
 function renderCards(jsondata) {
 
-  // Contenedor donde vamos a meter las cards
+  // Container where the cards will be appended
   const container = document.getElementById("characters");
 
-  // Plantilla de la card
+  // Card template
   const plantilla = document.getElementById("plantilla");
 
-  // Recorremos los personajes
+  // Loop through the characters
   for (let char of jsondata.data.results) {
 
-    // Hacemos una copia de la plantilla
+    // Clone the template content
     const card = plantilla.content.cloneNode(true);
 
-    // Buscamos los elementos de la card
+    // Find the card elements
     const imagen = card.querySelector(".imagen");
     const nombre = card.querySelector(".nombre");
     const descripcion = card.querySelector(".descripcion");
 
-    // Ponemos los datos del personaje
+    // Fill in the character data
     imagen.src = `${char.thumbnail.path}.${char.thumbnail.extension}`;
     imagen.alt = char.name;
 
     nombre.textContent = char.name;
-
+    
+    // Use a fallback text if the character has no description
     descripcion.textContent =
       char.description || "No hay descripción disponible.";
 
-    // Añadimos la card al contenedor
+    // Add the card to the container
     container.appendChild(card);
   }
 }
