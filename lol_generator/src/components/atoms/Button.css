@@ -1,0 +1,26 @@
+.button {
+  border-radius: 23px;
+  border: 0;
+  padding: 15px 22px;
+  font-size: 18px;
+  font-family: inherit;
+  background-color: #77e193;
+  color: #61574b;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.button:hover:not(:disabled) {
+  background-color: #788b7d;
+  color: whitesmoke;
+}
+
+.button:focus-visible {
+  outline: 3px solid #833ab4;
+  outline-offset: 2px;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
