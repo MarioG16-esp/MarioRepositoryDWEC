@@ -1,3 +1,4 @@
+import { JOKE_API_URL } from '../../'
 import type { JokeApiResponse, TwoPartJoke } from '../interfaces/joke'
 
 

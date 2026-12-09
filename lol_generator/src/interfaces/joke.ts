@@ -28,8 +28,7 @@ export interface SingleJoke extends BaseJoke {
 }
 
 export type Joke = TwoPartJoke | SingleJoke
-
-/** Respuesta de JokeAPI cuando algo falla (`error: true`). */
+ 
 export interface JokeApiError {
   error: true
   internalError?: boolean
