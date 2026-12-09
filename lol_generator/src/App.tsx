@@ -1,4 +1,4 @@
-import { JokeGeneratorPage } from './pages/JokeGeneratorPage.tsx'
+import { JokeGeneratorPage } from './components/pages/JokeGeneratorPage.tsx'
 
 function App() {
   return <JokeGeneratorPage />
