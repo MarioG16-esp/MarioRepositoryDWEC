@@ -1,0 +1,11 @@
+.heading {
+  color: #833ab4;
+  background-image: linear-gradient(90deg, #833ab4 0%, #bda8e3 37%, #fcb045 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.heading--1 { font-size: 50px; }
+.heading--2 { font-size: 32px; }
+.heading--3 { font-size: 22px; }
