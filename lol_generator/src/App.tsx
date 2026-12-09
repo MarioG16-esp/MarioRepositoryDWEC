@@ -1,7 +1,7 @@
-import { JokeGeneratorPage } from './components/pages/JokeGeneratorPage.tsx'
+import {  } from './components/pages/JokeGeneratorPage.tsx'
 
 function App() {
-  return <JokeGeneratorPage />
+  return 
 }
 
 export default App
